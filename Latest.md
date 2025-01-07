@@ -1,13 +1,13 @@
 # Latest Autobuilds
 
-[linux64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-06-12-53/ffmpeg-N-118247-g19c95ecbff-linux64-nonfree-shared.tar.xz)
+[linux64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-07-12-51/ffmpeg-N-118248-g252fc2e047-linux64-nonfree-shared.tar.xz)
 
-[linux64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-06-12-53/ffmpeg-N-118247-g19c95ecbff-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-07-12-51/ffmpeg-N-118248-g252fc2e047-linux64-nonfree.tar.xz)
 
-[linuxarm64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-06-12-53/ffmpeg-N-118247-g19c95ecbff-linuxarm64-nonfree-shared.tar.xz)
+[linuxarm64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-07-12-51/ffmpeg-N-118248-g252fc2e047-linuxarm64-nonfree-shared.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-06-12-53/ffmpeg-N-118247-g19c95ecbff-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-07-12-51/ffmpeg-N-118248-g252fc2e047-linuxarm64-nonfree.tar.xz)
 
-[win64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-06-12-53/ffmpeg-N-118247-g19c95ecbff-win64-nonfree-shared.zip)
+[win64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-07-12-51/ffmpeg-N-118248-g252fc2e047-win64-nonfree-shared.zip)
 
-[win64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-06-12-53/ffmpeg-N-118247-g19c95ecbff-win64-nonfree.zip)
+[win64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2025-01-07-12-51/ffmpeg-N-118248-g252fc2e047-win64-nonfree.zip)
