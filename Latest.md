@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[linux64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-linux64-nonfree-shared.tar.xz)
+[linux64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-linux64-nonfree-shared.tar.xz)
 
-[linux64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-linux64-nonfree.tar.xz)
 
-[linuxarm64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-linuxarm64-nonfree-shared.tar.xz)
+[linuxarm64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-linuxarm64-nonfree-shared.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-linuxarm64-nonfree.tar.xz)
 
-[win64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-win64-nonfree-shared.zip)
+[win64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-win64-nonfree-shared.zip)
 
-[win64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-win64-nonfree.zip)
+[win64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-win64-nonfree.zip)
 
-[winarm64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-winarm64-nonfree-shared.zip)
+[winarm64-nonfree-shared](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-winarm64-nonfree-shared.zip)
 
-[winarm64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-24-13-43/ffmpeg-N-124093-g5134b0aceb-winarm64-nonfree.zip)
+[winarm64-nonfree](https://github.com/BnqDzj/FFmpeg-Builds-nonfree/releases/download/autobuild-2026-04-25-13-23/ffmpeg-N-124094-g45fe315cf0-winarm64-nonfree.zip)
